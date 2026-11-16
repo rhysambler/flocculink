@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :381: for Floccus bookmark sync browser extension -->
+<!--- highestId :382: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>Bookmarks Bar</title>
@@ -914,6 +914,9 @@
       <title>Prince of Persia : 4D Prince</title>
     </bookmark>
   </folder>
+  <bookmark href="https://docs.short.io/articles/features/features/understanding-and-managing-query-string-parameter-merging-in-short.io" id="382">
+    <title>Understanding and managing query string parameter merging in Short.io | Short.io Docs</title>
+  </bookmark>
 </folder>
 <folder id="3">
   <title>Mobile Bookmarks</title>
