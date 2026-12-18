@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :387: for Floccus bookmark sync browser extension -->
+<!--- highestId :388: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>Bookmarks Bar</title>
@@ -31,6 +31,9 @@
   </bookmark>
   <folder id="113">
     <title>Projects</title>
+    <bookmark href="https://auth.officeworks.com.au/u/login?state=hKFo2SA5eDJiUGR6LU0zaWhlSGJ5WEFtNm5hNkIxOGg5T0pSRaFur3VuaXZlcnNhbC1sb2dpbqN0aWTZIEw4aXpNa3JPZlBLNTUxS3I1azdpVTU1SWhXTVJjQ2JHo2NpZNkgbmZ1WFNZTFhJWGFDSlZSRlVVb0tFV0x1bkwyblNRdHc" id="388">
+      <title>Log in | Officeworks</title>
+    </bookmark>
     <bookmark href="https://whatsmyname.app/" id="123">
       <title>WhatsMyName Web</title>
     </bookmark>
