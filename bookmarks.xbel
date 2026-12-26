@@ -259,9 +259,6 @@
         </bookmark>
       </folder>
     </folder>
-    <bookmark href="https://github.com/smicallef/spiderfoot" id="389">
-      <title>GitHub - smicallef/spiderfoot: SpiderFoot automates OSINT for threat intelligence and mapping your attack surface. · GitHub</title>
-    </bookmark>
   </folder>
 </folder>
 <folder id="2">
@@ -363,6 +360,9 @@
     </bookmark>
     <bookmark href="https://proton.me/pass/password-generator" id="101">
       <title>Proton Password generator</title>
+    </bookmark>
+    <bookmark href="https://github.com/smicallef/spiderfoot" id="389">
+      <title>GitHub - smicallef/spiderfoot: SpiderFoot automates OSINT for threat intelligence and mapping your attack surface. · GitHub</title>
     </bookmark>
   </folder>
   <folder id="285">
