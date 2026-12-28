@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :389: for Floccus bookmark sync browser extension -->
+<!--- highestId :391: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>Bookmarks Bar</title>
@@ -363,6 +363,12 @@
     </bookmark>
     <bookmark href="https://github.com/smicallef/spiderfoot" id="389">
       <title>GitHub - smicallef/spiderfoot: SpiderFoot automates OSINT for threat intelligence and mapping your attack surface. · GitHub</title>
+    </bookmark>
+    <bookmark href="https://github.com/soxoj/maigret" id="390">
+      <title>GitHub - soxoj/maigret: 🕵️‍♂️ Collect a dossier on a person by username from 6K websites · GitHub</title>
+    </bookmark>
+    <bookmark href="https://192.168.72.115:9090/storage#/sdc2" id="391">
+      <title>Storage - rhys@aths-02</title>
     </bookmark>
   </folder>
   <folder id="285">
