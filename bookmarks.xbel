@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :394: for Floccus bookmark sync browser extension -->
+<!--- highestId :395: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>Bookmarks Bar</title>
@@ -260,11 +260,14 @@
       </folder>
     </folder>
   </folder>
+  <bookmark href="https://192.168.72.115:9090/storage#/sdc2" id="391">
+    <title>aths-02</title>
+  </bookmark>
   <bookmark href="https://192.168.72.115:9090/" id="392">
     <title>aths-02</title>
   </bookmark>
-  <bookmark href="https://192.168.72.115:9090/storage#/sdc2" id="391">
-    <title>aths-02</title>
+  <bookmark href="https://github.com/kuznetz/cockpit-port-forward" id="395">
+    <title>GitHub - kuznetz/cockpit-port-forward: Port forwarding in Cockpit over Firewalld · GitHub</title>
   </bookmark>
 </folder>
 <folder id="2">
